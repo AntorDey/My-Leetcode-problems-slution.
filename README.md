@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0283-move-zeroes) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0283-move-zeroes) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0912-sort-an-array) |
