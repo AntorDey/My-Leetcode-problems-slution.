@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0409-longest-palindrome) |
+| [0424-longest-repeating-character-replacement](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0424-longest-repeating-character-replacement) |
 ## Math
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0409-longest-palindrome) |
+| [0424-longest-repeating-character-replacement](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0424-longest-repeating-character-replacement) |
 | [0709-to-lower-case](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0796-rotate-string) |
 | [1859-sorting-the-sentence](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/1859-sorting-the-sentence) |
@@ -184,4 +186,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
