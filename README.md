@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0287-find-the-duplicate-number) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0409-longest-palindrome) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0912-sort-an-array) |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -113,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0912-sort-an-array) |
 ## Binary Search
@@ -199,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0424-longest-repeating-character-replacement) |
 | [1004-max-consecutive-ones-iii](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/AntorDey/My-Leetcode-problems-slution./tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
